@@ -1,0 +1,35 @@
+
+> open-hub@1.0.0 dev
+> concurrently "npm run server" "npm run client"
+
+[0] 
+[0] > open-hub@1.0.0 server
+[0] > cd server && npm run dev
+[0] 
+[1] 
+[1] > open-hub@1.0.0 client
+[1] > cd client && npm run dev
+[1] 
+[0] 
+[0] > open-hub-server@1.0.0 dev
+[0] > nodemon index.js
+[0] 
+[1] 
+[1] > open-hub-client@1.0.0 dev
+[1] > vite --host 0.0.0.0 --port 5173
+[1] 
+[0] [33m[nodemon] 3.1.10[39m
+[0] [33m[nodemon] to restart at any time, enter `rs`[39m
+[0] [33m[nodemon] watching path(s): *.*[39m
+[0] [33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[0] [32m[nodemon] starting `node index.js`[39m
+[1] 
+[1]   VITE v4.5.14  ready in 295 ms
+[1] 
+[1]   ➜  Local:   http://localhost:5173/
+[1]   ➜  Network: http://10.2.33.11:5173/
+[0] Connected to SQLite database
+[0] Database tables created and sample data inserted
+[0] Database initialized successfully
+[0] Server running on port 3001
+[0] Health check: http://localhost:3001/api/health
