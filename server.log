@@ -33,3 +33,9 @@
 [0] Database initialized successfully
 [0] Server running on port 3001
 [0] Health check: http://localhost:3001/api/health
+[1] 5:04:08 PM [vite] vite.config.js changed, restarting server...
+[1] 5:04:08 PM [vite] server restarted.
+[1] Terminated
+[0] Terminated
+[1] npm run client exited with code 143
+[0] npm run server exited with code 143

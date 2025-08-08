@@ -3,9 +3,11 @@
 > vite --host 0.0.0.0 --port 5173
 
 Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+Port 5175 is in use, trying another one...
 
-  VITE v4.5.14  ready in 182 ms
+  VITE v4.5.14  ready in 172 ms
 
-  ➜  Local:   http://localhost:5174/
-  ➜  Network: http://10.2.33.11:5174/
+  ➜  Local:   http://localhost:5176/
+  ➜  Network: http://10.2.33.11:5176/
   ➜  press h to show help
